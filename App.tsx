@@ -5,16 +5,22 @@ import symbolOn from './assets/lanternas/verde.png'
 export default function App() {
   const isActive = true;
   return (
-    <View style={styles.container}>
+    <View style={isActive ? styles.containerOn : styles.containerOff}>
        <Image source={isActive ? symbolOn : symbolOff} />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  containerOn: {
     flex: 1,
     backgroundColor: 'white',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  containerOff: {
+    flex: 1,
+    backgroundColor: 'gray',
     alignItems: 'center',
     justifyContent: 'center',
   },
