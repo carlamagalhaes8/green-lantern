@@ -1,11 +1,17 @@
+import React, {useState} from 'react';
+
 import { StyleSheet, Text, View, Image, TouchableOpacity } from 'react-native';
 import symbolOff from './assets/lanternas/lanterna-preta.png'
 import symbolOn from './assets/lanternas/verde.png'
 
 export default function App() {
-  const isActive = true;
+  const [isActive, setisActive] = useState(false)
+
   function handleSymbol(){
-    console.log("Olá mundo")
+    setisActive((oldValue:boolean)=>{
+      return !oldValue
+    })
+    console.log(isActive)
   }
 
   return (
